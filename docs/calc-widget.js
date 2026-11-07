@@ -44,7 +44,9 @@
         '</div>' +
         '<span class="chip chip--' + chip[0] + '">' + chip[1] + '</span>' +
       '</div>';
-    }).join('');
+    }).join('') +
+      '<p class="mini-note">Assumes each one has been replaced on its usual ' +
+      'schedule. If yours is original, it is as old as the house.</p>';
     return true;
   };
 })();

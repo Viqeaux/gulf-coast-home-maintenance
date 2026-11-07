@@ -27,6 +27,31 @@ Newest first.
 
 ---
 
+## [1.43.2], 2026-11-07
+
+### Fixed
+
+- **The home page's "Who made this" section is numbered 06 again.** It had
+  shared "05" with the FAQ above it since the FAQ landed.
+- "To hand" is now "on hand" in the calculator's build-year hint and in the
+  planner's Setup note, the same Britishism corrected twice before in other
+  copy. The planner fix reaches buyers on its next rebuild.
+- Six changelog headings between 1.40.0 and 1.43.0 had lost their version
+  numbers and read only ", 2026-10-10". Restored from the annotated tags.
+
+### Added
+
+- **The home page's borrowed-time panel states its assumption.** It computes
+  ages as if every system were replaced right on schedule, then presented
+  those ages as fact: a reader with the original water heater in a 2005 house
+  saw "About 3 years old" and "On schedule" on a tank well past its range.
+  One line now sits under the results: assumes each one has been replaced on
+  its usual schedule, and if yours is original it is as old as the house. The
+  full calculator, one click away, takes the real years.
+
+Feeds verified byte-identical, so no `SEQUENCE` change and subscribers see
+nothing.
+
 ## [1.43.1], 2026-10-10
 
 ### Changed
@@ -46,7 +71,7 @@ Newest first.
 - Florida's meta description still said "checked against the program's
   terms"; it now says the FAQ, which is what 1.42.0 checked it against.
 
-, 2026-10-10
+## [1.43.0], 2026-10-10
 
 ### Added
 
@@ -66,7 +91,7 @@ Newest first.
 - `check_resources.py` now accepts PDFs. TDI answers 406 to an HTML-only
   request for its fact sheet, which read as a dead link.
 
-, 2026-10-10
+## [1.42.1], 2026-10-10
 
 ### Fixed
 
@@ -81,7 +106,7 @@ Newest first.
     consumer office.
   - American spellings: curb, license.
 
-, 2026-10-10
+## [1.42.0], 2026-10-10
 
 ### Changed
 
@@ -114,7 +139,7 @@ Newest first.
 - American spellings on the generated pages: license, neighbors, check,
   organization, recognize, inward.
 
-, 2026-10-10
+## [1.41.0], 2026-10-10
 
 ### Added
 
@@ -123,7 +148,7 @@ Newest first.
   entry, where the why and any how-to video live. `month-tasks.js` carries the
   slug beside each title to make that possible. Feeds unchanged.
 
-, 2026-10-10
+## [1.40.1], 2026-10-10
 
 ### Added
 
@@ -133,7 +158,7 @@ Newest first.
   candidates came from a humidifier maker, the wrong voice for a page telling
   Gulf readers to dehumidify.
 
-, 2026-10-10
+## [1.40.0], 2026-10-10
 
 ### Added
 

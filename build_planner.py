@@ -332,7 +332,7 @@ def sheet_setup(wb):
         (5, "Home build year", 2005, None, "assume", "0",
          "EXAMPLE VALUE. Change it to your own before you trust anything else in here. "
          "It is the one number that makes the I-don't-know options work, and it is on your "
-         "county appraisal record if you do not have it to hand."),
+         "county appraisal record if you do not have it on hand."),
         (6, "Region", "Gulf Coast", "RegionList", "input", "@",
          "Sets both factors below. Gulf Coast is the base the reference numbers were written for."),
         (7, "Regional cost factor", formula(
