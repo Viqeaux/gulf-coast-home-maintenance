@@ -468,6 +468,11 @@ edits. `TWO_PAGE_MONTHS` exists because May measured over.
 off-center". And `min-width` does nothing on an inline element, which an anchor
 is by default.
 
+**Shell edits have eaten markdown lines twice now**: a line of `audit.md`
+around 1.37.0, and six version headings in `CHANGELOG.md`, found 2026-11-07
+and restored from the annotated tags, which is the recovery route. After any
+bulk shell pass over a markdown file, grep the headings before committing.
+
 ## Market data, from Etsy Marketplace Insights
 
 Searches per 30 days against competing listings. This is what set the price and
@@ -656,9 +661,51 @@ While it is, every "get in touch" route on the site says Etsy. Put a mailbox
 somebody reads between those quotes and run the build.
 
 
-## What to do next, as of 2026-08-21 evening
+## What to do next, as of 2026-11-07
 
-Ranked. The site is in good shape after 1.19.1 through 1.23.2 and **site work
+The whole thing was reviewed end to end on this date, repo and live site both,
+and it is in good shape: no console errors, the feed buttons handing out
+correct absolute addresses, every resource page checked within 37 days, the
+contrast tokens and the phone menu holding. What the review found was fixed
+the same day and shipped as **v1.43.2**: the home page's "Who made this"
+section sharing "05" with the FAQ, "to hand" in the calculator's hint and the
+planner's Setup note, the borrowed-time widget presenting its
+replaced-on-schedule arithmetic as fact (it now says the assumption in a line
+under its results; that line is load-bearing, keep it), and six changelog
+headings between 1.40.0 and 1.43.0 that had lost their version numbers to a
+shell accident, restored from the annotated tags.
+
+Ranked, and the first two carry dates:
+
+1. **Freeze content, due now.** The Search Console section below set
+   mid-November, and it is mid-November. There are no winter queries because
+   there is no winter content. A freeze-prep resource page at the pointer
+   standard, around the two freeze tasks the calendar already carries, is the
+   next page.
+2. **The monthly Search Console re-export, due around 2026-11-10.** First
+   comparisons: whether the WPI-8 page ranks, and whether the 1.43.1 title
+   rewrites moved the five state pages off pages 5 to 9.
+3. **The planner and workbook: cost verification, then prices, then
+   listings.** Unchanged since August and still the largest work a session can
+   do without Chad. The kit-plus-planner bundle is the January pairing, so
+   December is when this pipeline should be finished. The "on hand" fix in
+   `build_planner.py` ships with whatever rebuild the listing work causes and
+   needs no trip of its own.
+4. **Binder placement out of season.** The season closes November 30, and the
+   question already recorded under Outstanding, whether the binder keeps its
+   slot above the agent edition in months nobody is shopping for it, becomes
+   current in December.
+
+Two design observations from the review, recorded rather than acted on
+because the layout rule below still holds: on a phone the hero's primary
+button is dark on a dark photo and the two gold links under it draw the eye
+first, and the phone menu is a flat list of about twenty entries that grows
+by one with every resource page, which will want grouping at around fifteen
+grants. Both wait for analytics or Chad.
+
+## What to do next, as of 2026-08-21 evening, superseded by the list above
+
+Kept for the reasoning, which still holds. Ranked. The site is in good shape after 1.19.1 through 1.23.2 and **site work
 has hit diminishing returns**: everything there improves conversion for people
 who already arrive, and almost nobody does. Analytics went live this morning,
 so the first real traffic numbers exist within a week.
