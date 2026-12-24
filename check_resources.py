@@ -79,7 +79,9 @@ UA = ("Mozilla/5.0 (compatible; GulfCoastResourceCheck/1.0; "
 # reported separately from failures, because a source that always reports DEAD
 # trains everybody to ignore the output, which costs more than the check is
 # worth. At re-check time these get opened by hand.
-MANUAL_HOSTS = ("ldi.la.gov",)
+# floodsmart.gov joined 2026-12-24: FEMA's CDN began refusing this script
+# (URLError on every fetch) while the pages load fine in a browser.
+MANUAL_HOSTS = ("ldi.la.gov", "floodsmart.gov")
 
 # Hosts that are ours, or are type and not content. Never checked.
 SKIP_HOSTS = ("gulfcoasthomemaintenance.com", "fonts.googleapis.com",

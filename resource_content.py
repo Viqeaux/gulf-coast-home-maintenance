@@ -11,7 +11,7 @@ send the reader to the document that decides. Do not print a figure that would
 be wrong for most readers in order to have a figure.
 """
 
-CHECKED_LINE = "Checked against the named sources on 10 October 2026"
+CHECKED_LINE = "Checked against the named sources on 24 December 2026"
 
 DOI_LINKS = """    <ul>
       <li><a href="https://www.mid.ms.gov/" target="_blank" rel="noopener">Mississippi Insurance Department</a></li>

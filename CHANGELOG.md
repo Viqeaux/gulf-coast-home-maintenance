@@ -27,6 +27,63 @@ Newest first.
 
 ---
 
+## [1.44.0], 2026-12-24
+
+Quarterly re-check of all twelve resource pages against their sources, with
+three programs rewritten where the programs themselves changed. Feeds verified
+byte-identical; no SEQUENCE bump.
+
+### Changed
+
+- **My Safe Florida Home, rechecked and repointed.** The program relaunched in
+  December 2026 on a new Applicant Portal, retired its old FAQ page, and moved
+  the fine print to a Support Center knowledge base; their funding article
+  (updated December 22, 2026) says applications are open. The page now points
+  at the Support Center, corrects the low-income grant mechanics per their
+  articles (paid directly, no match, nothing owed up front, unlike the
+  matching grant's reimbursement against a paid-in-full invoice), adds the
+  24-month inspection window and their work-before-approval-will-be-denied
+  warning, and adds a paragraph on the new Florida home hardening sales tax
+  refund (July 2026 to June 2028, up to $500, run by the Department of
+  Revenue, stackable with the grant).
+- **Strengthen Alabama Homes, 2027 schedule.** The October 2026 rounds are
+  past; their schedule now lists 2027 rounds with grant counts (Mobile
+  January 5 and Baldwin January 7 at 110 grants each, April 6 and 8 at 100,
+  July 6 and 8 at 50, always 9 a.m., first come first served). The
+  Jefferson/Tuscaloosa/Escambia sentence came off, since their homepage no
+  longer carries it. The 7-day deadline list now matches their current steps
+  (the evaluator-selection deadline is no longer stated), and their
+  fail-the-evaluation and award-visible-after-three-bids rules were added.
+- **Louisiana Fortify Homes, rewritten against LDI's redesigned pages.** LDI
+  rebuilt the program site around an application portal and no longer posts
+  round status or an announcement signup; the lede and between-rounds advice
+  now say so. Eligibility updated to their current lists: some new
+  construction is now typically eligible (previously excluded), and
+  duplexes, apartments, and rentals or second homes joined the
+  typically-not list. The partial-roof and dry-stack rules came off (no
+  longer published), insurance wording follows theirs ("active homeowners
+  insurance"), and the five-year certificate claims now carry their
+  "generally" qualifiers. The 25-parish list verified unchanged.
+- **Flood 30-day rule verified.** FloodSmart's quote and all four exceptions
+  match the page as written; dates moved only.
+- All twelve checked dates moved to December 24, 2026, on the pages, the
+  shelf index rows, and the home page grant cards. The remaining eight
+  pages' sources verified with no claim drift (wind pool pages' October
+  storm example holds as a dated past-tense account).
+
+### Fixed
+
+- `check_resources.py`: floodsmart.gov added to MANUAL_HOSTS; FEMA's CDN now
+  refuses the script while the pages load fine in a browser, same precedent
+  as ldi.la.gov.
+
+### Known
+
+- aldoi.gov was unreachable all day on December 24 (connection refused over
+  both http and https, script and browser alike), so the Alabama DOI pointer
+  links could not be verified this pass; the watcher reports it as DEAD
+  honestly. The links stay, since the domain is still the department's.
+
 ## [1.43.2], 2026-11-07
 
 ### Fixed
