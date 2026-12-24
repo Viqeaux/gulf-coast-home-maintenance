@@ -4,7 +4,7 @@ Everything a fresh session needs to pick this up. Read this first, then
 [README.md](README.md) for how the build works and [CHANGELOG.md](CHANGELOG.md)
 for why things are the way they are.
 
-Current version **v1.43.2**. Everything below is live unless marked otherwise.
+Current version **v1.44.0**. Everything below is live unless marked otherwise.
 
 ---
 
@@ -661,7 +661,50 @@ While it is, every "get in touch" route on the site says Etsy. Put a mailbox
 somebody reads between those quotes and run the build.
 
 
-## What to do next, as of 2026-11-07
+## What to do next, as of 2026-12-24
+
+The quarterly resource re-check ran on this date and shipped as **v1.44.0**:
+all twelve pages read against their sources, three rewritten because the
+programs changed underneath them. My Safe Florida Home relaunched on a new
+Applicant Portal with its FAQ moved to a Support Center knowledge base
+(applications open per their December 22 article; the page also gained a
+paragraph on Florida's new home hardening sales tax refund, DOR-run, up to
+$500, stackable with the grant). Alabama published its 2027 schedule with
+per-round grant counts (Mobile January 5 and Baldwin January 7 at 110 each,
+April at 100, July at 50). Louisiana redesigned its program site around a
+portal: some new construction is now typically eligible, where our page said
+the opposite, and the round-status and announcement-signup language is gone.
+Every checked date is 24 December 2026, so the shelf goes stale around
+**24 March 2027**. Feeds verified byte-identical; `SEQUENCE` stays 2.
+
+Two operational notes from the pass: **floodsmart.gov joined `MANUAL_HOSTS`**
+(FEMA's CDN now refuses the script; the pages load fine in a browser), and
+**aldoi.gov was unreachable all day** over both schemes, script and browser
+alike, so the Alabama DOI pointer links went unverified and the watcher
+reports the honest DEAD. First session in January: load aldoi.gov once; if it
+is back, nothing else to do, and if it is still down, that is a finding.
+
+Ranked:
+
+1. **Freeze content, now overdue twice.** Set for mid-November, still not
+   written, and it is deep winter now: the freeze queries the Search Console
+   section predicts are happening without us. A freeze-prep resource page at
+   the pointer standard, around the two freeze tasks the calendar already
+   carries, is the next page and has been since November.
+2. **The planner and workbook pipeline, January window.** The kit-plus-planner
+   bundle is the January pairing and January is days away. Cost verification,
+   then prices, then listings: still the largest work a session can do without
+   Chad, and the December deadline this list set is now.
+3. **Search Console re-exports, two missed.** The November 10 and December 10
+   monthly re-exports never happened; the only export is October 10. Needs
+   Chad (the property is his account). First comparisons when it happens:
+   whether the WPI-8 page ranks, and whether the 1.43.1 title rewrites moved
+   the five state pages off pages 5 to 9.
+4. **Binder placement out of season.** Season closed November 30; whether the
+   binder keeps its slot above the agent edition in months nobody is shopping
+   for it is a December question that is still Chad's call.
+
+## What to do next, as of 2026-11-07, superseded by the list above
 
 The whole thing was reviewed end to end on this date, repo and live site both,
 and it is in good shape: no console errors, the feed buttons handing out
@@ -1032,6 +1075,9 @@ changed what. Gitignoring it would lose that on every clone.
   harder to get around a state agency's bot protection is not something this
   project does, so Louisiana is reported under "By hand" and gets opened in a
   browser at re-check time. Do not "fix" this by faking a client.
+  **`floodsmart.gov` joined it on 2026-12-24** for the same reason: FEMA's CDN
+  began refusing the script (URLError on every fetch) while the pages load
+  fine in a real browser.
 
 ## Other grant programs, researched 2026-08-23
 
