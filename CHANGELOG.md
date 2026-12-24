@@ -27,6 +27,44 @@ Newest first.
 
 ---
 
+## [1.47.0], 2026-12-24
+
+An SEO pass driven by the October Search Console export rather than
+guessing: the real queries the site shows for, matched against what each
+page actually says. Feeds verified byte-identical; `SEQUENCE` stays 2.
+
+### Changed
+
+- **The Mississippi grant page names the towns.** "fortified roof waveland"
+  and the Pascagoula spellings are the export's second-biggest unserved
+  cluster (about 31 impressions), and the searcher's real question is
+  whether the program reaches their town. The six-coastal-county paragraph
+  now says which towns sit in which county, Waveland to Lucedale, with the
+  building-code condition unchanged as the operative fact. Geography, not a
+  program claim, so the checked date does not move.
+- **The home page's Mississippi card was stale and is fixed.** It still said
+  "Wind Pool policyholders in three coastal counties"; the December re-check
+  established the program is statewide in rounds, six counties carry the
+  code condition, and the wind pool limit belongs to the open round. The
+  card now says that, and the Louisiana card trades "eligible parishes" for
+  the verified "25 parishes".
+- **"Requirements" now appears on the Alabama and Louisiana pages**, as a
+  one-line lead-in to each "Who qualifies" list. Nineteen impressions of
+  "fortified roof requirements alabama/louisiana" queries were landing on
+  pages that never used the word. One honest use each, no stuffing.
+- **The shop page title sells instead of naming itself.** "The Shop, Gulf
+  Coast Home Maintenance" became "Printable Home Maintenance Kit, Storm
+  Season Binder and Agent Edition, Gulf Coast", and the og:title follows.
+  The old title's only search words were the brand's.
+- **sitemap.xml lastmod** moved to 2026-12-24 for the three changed pages
+  that were dated older (home, shop, Mississippi).
+
+Not done, on purpose: nothing for the "fortified roof cost" cluster, because
+the site prints no costs by rule; no new town or builder-certification
+pages, because new shelf pages come from a session with primary sources
+open; and no home layout change for the freeze page, which the nav and
+footer already link sitewide.
+
 ## [1.46.0], 2026-12-24
 
 The planner and workbook pipeline: the December gate passed and the two

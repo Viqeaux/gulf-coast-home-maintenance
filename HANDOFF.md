@@ -4,7 +4,7 @@ Everything a fresh session needs to pick this up. Read this first, then
 [README.md](README.md) for how the build works and [CHANGELOG.md](CHANGELOG.md)
 for why things are the way they are.
 
-Current version **v1.46.0**. Everything below is live unless marked otherwise.
+Current version **v1.47.0**. Everything below is live unless marked otherwise.
 
 ---
 
@@ -701,6 +701,16 @@ per row in the product), prices decided at the top of both spec ranges
 (`product/etsy-listing-planner.md`, `product/etsy-listing-workbook.md`) and
 both listing image builders alongside them. What remains of the pipeline
 needs Chad's hands, which is the top of the list below.
+
+An SEO pass followed as **v1.47.0**, driven by the October Search Console
+export rather than guessing: the Mississippi page now names the towns in
+its six counties (the Waveland and Pascagoula searches were the biggest
+unserved cluster), "requirements" joined the Alabama and Louisiana qualify
+sections, the shop title carries product words instead of "The Shop", and
+the home page's Mississippi card, still saying "three coastal counties"
+after the December re-check made that wrong, was fixed. The next real SEO
+lever is the re-export, item 2 below; after that, the town queries argue
+for shelf pages only a primary-sources session should write.
 
 Ranked:
 
