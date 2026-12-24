@@ -1054,13 +1054,24 @@ top-10 positions. Real searches: about 900.
   to 9. That is mostly a young domain with no inbound links. Next cheap step:
   check titles and ledes against the words searched ("waiting period", "is it
   too late", "lottery", "schedule").
-- Smaller clusters not yet served: FORTIFIED roof **cost** (the site prints
-  no costs, by rule), and Mississippi coast town searches (Waveland,
-  Pascagoula).
+- Smaller clusters: FORTIFIED roof **cost** stays unserved by rule, since
+  the site prints no costs. The Mississippi coast town searches (Waveland,
+  Pascagoula) got serving text in v1.47.0, the towns named inside the
+  Mississippi page's county paragraph; if the next export shows that
+  cluster growing anyway, that is the data arguing for a dedicated shelf
+  page, written the only way shelf pages are, with the primary sources
+  open.
 - No winter queries yet, because there is no winter content. Freeze content
-  should be live by mid-November.
+  should be live by mid-November. (It shipped 2026-12-24 in v1.45.0.)
 
 Re-export monthly. Compare positions for the WPI-8 page first.
+
+**The October export has been fully acted on.** v1.47.0 (2026-12-24) was
+the on-page response: the town names, "requirements" wording on the Alabama
+and Louisiana pages, the shop title rewritten to carry product words, and
+the home page's stale Mississippi card fixed in passing. A fresh pass over
+this same export will find nothing new; the next SEO work starts with the
+next export, which is ranked item 2 above and needs Chad's account.
 
 ## The resource watcher, built 2026-08-23
 
