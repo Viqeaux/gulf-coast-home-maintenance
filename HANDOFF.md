@@ -4,7 +4,7 @@ Everything a fresh session needs to pick this up. Read this first, then
 [README.md](README.md) for how the build works and [CHANGELOG.md](CHANGELOG.md)
 for why things are the way they are.
 
-Current version **v1.45.0**. Everything below is live unless marked otherwise.
+Current version **v1.46.0**. Everything below is live unless marked otherwise.
 
 ---
 
@@ -101,6 +101,8 @@ python optimize_images.py       # after replacing docs/img/hero.png
 python build_planner.py                   # the reserve planner, one .xlsx, into product/
 python qa_planner.py                      # builds it, calculates it, runs the eleven cases
 python qa_planner.py --checklist          # the five checks to do by hand in Sheets
+python build_planner_listing.py           # ten Etsy photos, framing screenshots from product/listing-planner/raw/
+python build_planner_listing.py --wanted  # lists the raw captures still needed
 python build_calculator.py                # the free calculator, into docs/calculator/
 
 python build_storm_binder.py              # the binder, print PDF, into product/
@@ -112,6 +114,7 @@ python build_video.py --binder            # the 14 second binder video
 python build_workbook.py                  # the storm workbook, one .xlsx, into product/
 python qa_workbook.py                     # builds it, calculates it, runs the fifteen cases
 python qa_workbook.py --checklist         # the six checks to do by hand in Sheets
+python build_workbook_listing.py          # ten Etsy photos, framing screenshots from product/listing-workbook/raw/
 ```
 
 Content lives in six files: `build_calendars.py` holds the 36 tasks and the
