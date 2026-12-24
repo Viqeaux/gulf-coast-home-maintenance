@@ -543,4 +543,183 @@ PAGES = [
         ],
         "limits": LIMITS,
     },
+
+    # ---------------------------------------------------------------- 6
+    {
+        "slug": "freeze-prep",
+        "published": "2026-12-24",
+        "title": "Protect Pipes From Freezing: the Gulf Coast Hard Freeze Checklist",
+        "description": "Checked against Red Cross, Ready.gov and TDI pages: which pipes freeze in coastal homes, what to do days before a hard freeze, when to drip faucets, and what insurance pays after a burst pipe.",
+        "og_title": "The Gulf Coast freeze checklist: the shutoff valve, then everything else",
+        "og_description": "Coastal homes are built for heat, not cold. What the Red Cross, Ready.gov and TDI say to do days before a hard freeze, the night it arrives, and after a pipe bursts.",
+        "h1": "Protect the pipes: the Gulf Coast hard freeze checklist",
+        "standfirst": "A freeze that is routine weather in Ohio bursts pipes here, because coastal plumbing is run for heat: through attics, garages and uninsulated exterior walls. The fixes are cheap and the list is short, and the most important item on it is knowing where one valve is.",
+        "checked": CHECKED_LINE,
+        "body": """    <p class="lede">
+      <strong>Find the main water shutoff before the forecast makes you.</strong>
+      Everything else on this page limits how likely a pipe is to burst. The
+      shutoff decides what happens if one does: knowing where it is, and that
+      you can actually turn it, is the difference between a wet floor and a
+      flooded house. The free calendar carries this twice, as
+      <a href="../../guides/#dec-freeze-prep">December's freeze prep task</a>
+      and <a href="../../guides/#jan-freeze-prep">January's shutoff check</a>,
+      because it is the one item here that has to be done before the cold
+      shows up.
+    </p>
+
+    <h2>Why Gulf Coast homes lose to a freeze</h2>
+    <p>
+      The American Red Cross keeps
+      <a href="https://www.redcross.org/get-help/how-to-prepare-for-emergencies/types-of-emergencies/winter-storm/frozen-pipes.html" target="_blank" rel="noopener">a frozen pipes page</a>
+      that lists which pipes freeze first: outdoor hose bibs, pool and
+      sprinkler supply lines, pipes in unheated spaces like attics, garages,
+      basements, crawl spaces and under kitchen cabinets, and pipes run
+      against exterior walls with little or no insulation. That list reads
+      like a tour of coastal construction. Houses here are plumbed for heat,
+      which is why a freeze that northern homes shrug off bursts pipes from
+      Houston to Pensacola, and why the few hard freezes this coast gets do
+      so much damage.
+    </p>
+    <p>
+      The same physics is on their page in one sentence: water expands as it
+      freezes, and no pipe material cares how strong it is supposed to be.
+    </p>
+
+    <h2>Days before, while the stores still have supplies</h2>
+    <p>
+      The Red Cross's list and the Texas Department of Insurance's
+      <a href="https://www.tdi.texas.gov/tips/winter-safety.html" target="_blank" rel="noopener">winter storm page</a>
+      agree almost line for line, which is a good sign for a list:
+    </p>
+    <ul>
+      <li><strong>Hoses off, spigots covered.</strong> Remove, drain and
+      store garden hoses. Where there is an inside valve feeding an outdoor
+      spigot, close it, then open the spigot outside so anything left in the
+      pipe can drain, and freeze, without breaking it.</li>
+      <li><strong>Wrap what is exposed.</strong> Pipe sleeves or UL-listed
+      heat tape on anything in an unheated space. The Red Cross notes that
+      even a quarter inch of newspaper gives real protection in places where
+      freezes are rare and short, which is exactly this coast.</li>
+      <li><strong>The garage is plumbing too.</strong> TDI's page calls out
+      the clothes washer in an unheated garage: turn off its water and wrap
+      those pipes. Keep the garage door closed through the cold.</li>
+      <li><strong>Drain the sprinkler system</strong> per the manufacturer's
+      directions. The Red Cross says no antifreeze in those lines unless
+      directed: it is harmful to people, pets and landscaping.</li>
+      <li><strong>Leaving town?</strong> TDI says to turn the water off at
+      the shutoff and leave the heat on. The Red Cross puts a number on the
+      thermostat: no lower than 55 degrees.</li>
+    </ul>
+
+    <h2>The night it freezes</h2>
+    <ul>
+      <li><strong>Open the cabinet doors</strong> under kitchen and bathroom
+      sinks so the house's heat reaches the plumbing. The Red Cross adds the
+      detail a checklist forgets: move the cleaners and chemicals up out of
+      reach first, because the cabinet is open all night in a house with
+      kids.</li>
+      <li><strong>Drip the right faucets.</strong> The Red Cross says to let
+      cold water drip from faucets served by exposed pipes: moving water,
+      even a trickle, resists freezing. TDI goes further for a Texas-grade
+      freeze: run both the hot and the cold taps, and follow your city's
+      instructions if it limits water use while the grid and the water system
+      are strained.</li>
+      <li><strong>Hold the thermostat steady</strong>, day and night. The Red
+      Cross is plain about the trade: suspending the nighttime setback costs
+      something on the heating bill and is cheaper than the repair.</li>
+    </ul>
+
+    <h2>If a faucet gives you a trickle</h2>
+    <p>
+      A trickle where there should be pressure usually means ice, most often
+      along an exterior wall or where the service line enters the house.
+      The Red Cross's thawing advice, in order: keep the faucet open, because
+      moving water helps melt the blockage; warm the pipe gently with a
+      heating pad, a hair dryer, a space heater kept away from anything
+      flammable, or towels soaked in hot water; and never use a blowtorch,
+      a kerosene or propane heater, or any open flame. If you cannot find
+      the frozen section or cannot reach it, call a plumber.
+    </p>
+    <p>
+      <strong>If it has already burst, the order reverses: valve first.</strong>
+      TDI's page makes the point people learn the wet way: a frozen pipe that
+      broke has not flooded anything yet. The flood starts at thaw, so turn
+      the water off at the main shutoff before the ice lets go.
+    </p>
+
+    <h2>What insurance pays, per TDI</h2>
+    <p>
+      The clearest plain-language answers on this coast are on TDI's winter
+      page, and they travel well beyond Texas as questions to ask about your
+      own policy:
+    </p>
+    <ul>
+      <li><strong>Burst pipes are a homeowners question.</strong> Their page
+      says to ask your agent whether the policy covers sudden and accidental
+      water damage, which is the coverage that pays for a burst pipe.</li>
+      <li><strong>Flood insurance is the wrong door.</strong> TDI says it
+      plainly: flood insurance does not pay for damage caused by burst
+      pipes. A flood policy covers rising water, which has
+      <a href="../flood-insurance-30-day-rule/">its own page on this
+      shelf</a>.</li>
+      <li><strong>The checklist above is also the claim.</strong> TDI warns
+      that policies might not pay for frozen pipe damage if you did not take
+      steps to protect the pipes, such as keeping the heat on. What a
+      specific policy requires is written in that policy, which is the
+      document that decides.</li>
+      <li><strong>The refrigerator counts too.</strong> Their page notes that
+      policies often cover food that spoiled in a power failure the policy
+      covers, with the figures and conditions on their page. Photograph the
+      spoiled food and keep the list.</li>
+    </ul>
+    <p>
+      For a claim conversation in any of the five states, start with your own
+      policy and your state's insurance department:
+    </p>
+""" + DOI_LINKS + """
+
+    <h2>The cold snap itself</h2>
+    <p>
+      <a href="https://www.ready.gov/winter-weather" target="_blank" rel="noopener">Ready.gov's winter weather page</a>
+      covers the part that is not plumbing. Three of its points earn their
+      place here:
+    </p>
+    <ul>
+      <li><strong>The words mean different things.</strong> Per their page, a
+      Winter Storm <em>Warning</em> means hazardous weather is imminent or
+      occurring, usually issued 12 to 24 hours ahead. A <em>Watch</em> means
+      it is possible, 12 to 48 hours out. An <em>Advisory</em> is for
+      conditions that are an inconvenience with caution and dangerous
+      without it.</li>
+      <li><strong>Generators stay outside.</strong> Their rule: only use
+      generators and grills outdoors and away from windows, and never heat a
+      home with a gas stovetop or oven. Carbon monoxide after a freeze kills
+      people the freeze did not.</li>
+      <li><strong>Help with heating costs exists.</strong> Ready.gov points
+      people who cannot afford heating bills, weatherization or
+      energy-related home repairs to
+      <a href="https://acf.gov/ocs/programs/liheap" target="_blank" rel="noopener">LIHEAP</a>,
+      the federal energy assistance program, which is run through state
+      agencies.</li>
+    </ul>
+
+    <h2>The two tasks that make this automatic</h2>
+    <p>
+      The free calendar schedules this page: December's must-do is the pipe
+      insulation, the spigot covers and confirming the shutoff, and
+      January's follow-up is making sure the shutoff actually turns, because
+      a valve that has not moved in a decade often will not. If you only do
+      one thing on this page before the next freeze, do January's.
+    </p>
+""",
+        "next": [
+            ("../../guides/#dec-freeze-prep", "December's freeze prep task",
+             "the calendar's must-do, with the January shutoff check beside it."),
+            ("../../shop/", "The maintenance kit",
+             "all twelve months printed, with the step-by-step for every task. $12.99."),
+            ("../flood-insurance-30-day-rule/", "The flood insurance 30-day rule",
+             "burst pipes are homeowners business; rising water is this page's."),
+        ],
+        "limits": LIMITS,
+    },
 ]

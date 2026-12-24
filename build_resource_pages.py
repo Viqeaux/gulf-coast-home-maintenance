@@ -33,9 +33,10 @@ import os
 import site_chrome
 
 OUT = os.path.join("docs", "resources")
-CHECKED = "10 October 2026"
-ISO = "2026-10-10"
-PUBLISHED = "2026-08-22"   # first published; ISO moves with each re-check
+CHECKED = "24 December 2026"
+ISO = "2026-12-24"
+PUBLISHED = "2026-08-22"   # default first-published; a page dict may carry its
+                           # own "published". ISO moves with each re-check.
 
 SHELL = """<!doctype html>
 <html lang="en">
@@ -126,7 +127,7 @@ def article_ld(page):
                 "@type": "Article",
                 "headline": page["og_title"],
                 "description": page["og_description"],
-                "datePublished": PUBLISHED,
+                "datePublished": page.get("published", PUBLISHED),
                 "dateModified": ISO,
                 "author": {"@type": "Organization",
                            "name": "Gulf Coast Home Maintenance",

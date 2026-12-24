@@ -4,7 +4,7 @@ Everything a fresh session needs to pick this up. Read this first, then
 [README.md](README.md) for how the build works and [CHANGELOG.md](CHANGELOG.md)
 for why things are the way they are.
 
-Current version **v1.44.0**. Everything below is live unless marked otherwise.
+Current version **v1.45.0**. Everything below is live unless marked otherwise.
 
 ---
 
@@ -684,23 +684,25 @@ alike, so the Alabama DOI pointer links went unverified and the watcher
 reports the honest DEAD. First session in January: load aldoi.gov once; if it
 is back, nothing else to do, and if it is still down, that is a finding.
 
+The freeze page shipped the same day as **v1.45.0**:
+`/resources/freeze-prep/`, generated, checked against the Red Cross, TDI,
+Ready.gov and LIHEAP pages, with a new "When a freeze is coming" group on the
+shelf index. redcross.org joined `MANUAL_HOSTS` (403 to the script). That
+closes the freeze item this list opened with.
+
 Ranked:
 
-1. **Freeze content, now overdue twice.** Set for mid-November, still not
-   written, and it is deep winter now: the freeze queries the Search Console
-   section predicts are happening without us. A freeze-prep resource page at
-   the pointer standard, around the two freeze tasks the calendar already
-   carries, is the next page and has been since November.
-2. **The planner and workbook pipeline, January window.** The kit-plus-planner
+1. **The planner and workbook pipeline, January window.** The kit-plus-planner
    bundle is the January pairing and January is days away. Cost verification,
    then prices, then listings: still the largest work a session can do without
    Chad, and the December deadline this list set is now.
-3. **Search Console re-exports, two missed.** The November 10 and December 10
+2. **Search Console re-exports, two missed.** The November 10 and December 10
    monthly re-exports never happened; the only export is October 10. Needs
    Chad (the property is his account). First comparisons when it happens:
-   whether the WPI-8 page ranks, and whether the 1.43.1 title rewrites moved
-   the five state pages off pages 5 to 9.
-4. **Binder placement out of season.** Season closed November 30; whether the
+   whether the WPI-8 page ranks, whether the 1.43.1 title rewrites moved the
+   five state pages off pages 5 to 9, and whether the freeze page starts
+   catching the winter queries that had no page.
+3. **Binder placement out of season.** Season closed November 30; whether the
    binder keeps its slot above the agent edition in months nobody is shopping
    for it is a December question that is still Chad's call.
 

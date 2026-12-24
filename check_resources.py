@@ -81,7 +81,9 @@ UA = ("Mozilla/5.0 (compatible; GulfCoastResourceCheck/1.0; "
 # worth. At re-check time these get opened by hand.
 # floodsmart.gov joined 2026-12-24: FEMA's CDN began refusing this script
 # (URLError on every fetch) while the pages load fine in a browser.
-MANUAL_HOSTS = ("ldi.la.gov", "floodsmart.gov")
+# redcross.org joined 2026-12-24 with the freeze page: HTTP 403 to the
+# script, loads fine in a browser.
+MANUAL_HOSTS = ("ldi.la.gov", "floodsmart.gov", "redcross.org")
 
 # Hosts that are ours, or are type and not content. Never checked.
 SKIP_HOSTS = ("gulfcoasthomemaintenance.com", "fonts.googleapis.com",

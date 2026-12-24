@@ -48,6 +48,7 @@ RESOURCES = [
     ("resources/gulf-wind-pools/",              "Wind pools by state"),
     ("resources/roof-age-and-insurance/",       "Roof age and insurance"),
     ("resources/storm-contractors/",            "Checking a contractor"),
+    ("resources/freeze-prep/",                  "Hard freeze prep"),
 ]
 
 TOOLS = [

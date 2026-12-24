@@ -27,6 +27,41 @@ Newest first.
 
 ---
 
+## [1.45.0], 2026-12-24
+
+The freeze page: the shelf's thirteenth resource page and its first winter
+one, overdue since the Search Console section set mid-November.
+
+### Added
+
+- **/resources/freeze-prep/**, "Protect the pipes: the Gulf Coast hard freeze
+  checklist." A generated page at the pointer standard, checked against the
+  American Red Cross's frozen pipes page, TDI's winter storm page, Ready.gov's
+  winter weather page, and LIHEAP's landing page (now at acf.gov after the
+  federal domain move), all read on December 24, 2026. The days-before list,
+  the night-of list (which faucets to drip, per both sources), thawing rules
+  and the valve-first order for a burst, what insurance pays per TDI (the
+  sudden-and-accidental question, the flood exclusion, the
+  protect-your-pipes condition), Ready.gov's warning terms and generator
+  rules, and LIHEAP as the heating-help pointer. It backs up the calendar's
+  two freeze tasks and says so. New "When a freeze is coming" group on the
+  shelf index; nav, footer, RESOURCE_CHECKED and sitemap entries in the same
+  commit.
+
+### Fixed
+
+- The five generated pages' JSON-LD `dateModified` had stayed 2026-10-10
+  through the v1.44.0 re-check (the `ISO` constant in
+  `build_resource_pages.py`). Now 2026-12-24, and a generated page can carry
+  its own `datePublished`, which the freeze page is the first to use.
+- Sitemap `lastmod` values moved to 2026-12-24 for the pages the v1.44.0
+  re-check touched; that pass missed them.
+- "licence" on the shelf index, the thirty-second Britishism.
+- `check_resources.py`: redcross.org joined MANUAL_HOSTS, HTTP 403 to the
+  script while the page loads fine in a browser.
+
+Feeds verified byte-identical; no SEQUENCE bump.
+
 ## [1.44.0], 2026-12-24
 
 Quarterly re-check of all twelve resource pages against their sources, with

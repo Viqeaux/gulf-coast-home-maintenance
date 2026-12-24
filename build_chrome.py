@@ -42,6 +42,7 @@ RESOURCE_CHECKED = {
     "storm-contractors":            ("the licensing boards",  "24 December 2026"),
     "roof-age-and-insurance":       ("the sources",           "24 December 2026"),
     "wpi-8-certificate":            ("TDI's and TWIA's pages", "24 December 2026"),
+    "freeze-prep":                  ("the sources",            "24 December 2026"),
 }
 
 SIGNUP = """    <div class="foot-signup">
