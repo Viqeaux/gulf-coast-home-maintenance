@@ -229,9 +229,11 @@ def sheet_reference(wb):
          "Lifespans and costs the register uses when you have not entered your own. "
          "Costs are 2026 dollars, installed, for the Gulf South, before the regional factor "
          "on Setup. Every one of them is a starting point, not a quote: put your own figure "
-         "in the register's override column and the whole workbook follows it.")
+         "in the register's override column and the whole workbook follows it. Checked in "
+         "December 2026 against HomeGuide's cost guides, Remodeling's Cost vs Value 2025 "
+         "report and InterNACHI's life expectancy charts; the last column says which.")
     ws.merge_cells("A2:I2")
-    ws.row_dimensions[2].height = 42
+    ws.row_dimensions[2].height = 56
 
     band(ws, 4, ["System", "Category", "Lifespan (yrs)", "Typical range",
                  "Cost today ($)", "Typical range", "Tier", "Exposure driven",

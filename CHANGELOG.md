@@ -27,6 +27,53 @@ Newest first.
 
 ---
 
+## [1.46.0], 2026-12-24
+
+The planner and workbook pipeline: the December gate passed and the two
+listings written, which is everything the January launch needs except
+Chad's hands (screenshots, the Google Sheets import, and Etsy itself).
+
+### Added
+
+- **product/etsy-listing-planner.md**, the reserve planner's complete Etsy
+  listing at $34.99: title, description, 13 tags, photo plan, fee math, the
+  kit-plus-planner January bundle at $44.99, and the post-publish step that
+  flips the free calculator's `BUNDLE_URL` buy slot.
+- **product/etsy-listing-workbook.md**, the storm workbook's complete Etsy
+  listing at $27.99 on the carry/calculate line ("the binder is what you
+  carry, the workbook is what you calculate"), with the binder-plus-workbook
+  bundle at $39.99.
+- **build_planner_listing.py** and **build_workbook_listing.py**, the
+  listing image builders. The spreadsheets have no page renders to reuse, so
+  these frame real screenshots (dropped into `product/listing-*/raw/`) onto
+  brand backgrounds at Etsy's 4:3 grid size: a composed hero plus nine
+  captioned frames each. `--wanted` prints the capture list.
+
+### Changed
+
+- **The cost verification pass, which the handoff set as the gate on
+  listing.** All 49 planner rows checked against published figures:
+  HomeGuide's 2026 cost guides, Remodeling's Cost vs Value 2025 report
+  (the 2026 edition does not exist yet), and InterNACHI's life expectancy
+  charts, national and Florida. Forty-two rows held. Seven moved in
+  `planner_data.py`: gutters $1,800 to $2,000, exterior doors $2,200 to
+  $2,000, chimney liner $4,000 to $2,500 (a stainless reline is the
+  standard job), electrical panel $3,200 to $2,500, interior paint $3,000
+  to $4,000, the tankless range trimmed to $2,500-$6,000, and fiber cement
+  siding's lifespan 30 to 35. Two rows (vapor barrier, countertops)
+  upgraded from `estimate` to checked consensus.
+- **Every consensus row now names its source in the note**, so the
+  planner's Reference Data tab shows "(HomeGuide 2026)" and the like per
+  row, and the tab's header note states the December 2026 check. The
+  planner rebuilt with all of it, plus the "on hand" Setup fix that was
+  in source since 1.43.2 but not yet in the shipped file.
+- Both QA suites green after the edits: 11 planner cases, 15 workbook
+  cases, structure checks included. The calculator rebuilt byte-identical,
+  so the four site teaser systems were untouched by the corrections.
+- Feeds unchanged, `SEQUENCE` stays 2.
+
+---
+
 ## [1.45.0], 2026-12-24
 
 The freeze page: the shelf's thirteenth resource page and its first winter

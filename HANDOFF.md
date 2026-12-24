@@ -16,8 +16,8 @@ Current version **v1.45.0**. Everything below is live unless marked otherwise.
 | **The kit** | Every printable page, 27 of them, in two PDFs: print and fillable | Etsy only | $12.99 |
 | **The agent edition** | The same 27 pages branded for a realtor, plus a 4 page leave-behind. Four PDFs, print and fillable of each | Etsy only | $39 |
 | **The storm season binder** | 33 pages, mostly blanks: policies, room by room inventory, supply calculator, the countdown, shutdown, damage log, claim log, contractor vetting. Two PDFs, print and fillable | Etsy | $16.99 |
-| **The reserve planner** | One spreadsheet, nine tabs. Quick Check, 49 systems, the IDK engine, a 30 year forecast and a funding dashboard. Built 2026-08-16, **not listed yet** | Etsy, plus a Sheets copy link | Not set. See below |
-| **The storm season workbook** | One spreadsheet, ten tabs. The companion to the binder: deductibles in dollars, a 500 row inventory against the contents limit, the supply calculator, the damage log subtotaled by policy side, receipts and loss of use, the claim log, four contractors scored. Built 2026-08-16, **not listed yet** | Etsy, plus a Sheets copy link | Not set. See below |
+| **The reserve planner** | One spreadsheet, nine tabs. Quick Check, 49 systems, the IDK engine, a 30 year forecast and a funding dashboard. Built 2026-08-16, costs verified and listing written 2026-12-24, **not listed yet** | Etsy, plus a Sheets copy link | $34.99. See below |
+| **The storm season workbook** | One spreadsheet, ten tabs. The companion to the binder: deductibles in dollars, a 500 row inventory against the contents limit, the supply calculator, the damage log subtotaled by policy side, receipts and loss of use, the claim log, four contractors scored. Built 2026-08-16, listing written 2026-12-24, **not listed yet** | Etsy, plus a Sheets copy link | $27.99. See below |
 | **The free calculator** | Four systems of the forty-nine, on the site. The teaser for the planner, and the only page that gives before it asks | <https://gulfcoasthomemaintenance.com/calculator/> | Free, and stays free |
 
 **The binder is a different buying moment from the kit, and that is the point.**
@@ -690,12 +690,28 @@ Ready.gov and LIHEAP pages, with a new "When a freeze is coming" group on the
 shelf index. redcross.org joined `MANUAL_HOSTS` (403 to the script). That
 closes the freeze item this list opened with.
 
+The planner and workbook pipeline ran the same day and shipped as
+**v1.46.0**: the cost gate passed (all 49 rows checked against HomeGuide
+2026, Cost vs Value 2025 and InterNACHI, seven corrected, sources now named
+per row in the product), prices decided at the top of both spec ranges
+($34.99 planner, $27.99 workbook), both Etsy listing docs written
+(`product/etsy-listing-planner.md`, `product/etsy-listing-workbook.md`) and
+both listing image builders alongside them. What remains of the pipeline
+needs Chad's hands, which is the top of the list below.
+
 Ranked:
 
-1. **The planner and workbook pipeline, January window.** The kit-plus-planner
-   bundle is the January pairing and January is days away. Cost verification,
-   then prices, then listings: still the largest work a session can do without
-   Chad, and the December deadline this list set is now.
+1. **Launch the planner and workbook, January window.** Everything a session
+   can do alone is done; the remaining steps are Chad's, in order: (a) import
+   each .xlsx into Google Sheets once and run `qa_planner.py --checklist`
+   (five checks) and `qa_workbook.py --checklist` (six checks); (b) take the
+   twenty raw screenshots the listing docs table, into
+   `product/listing-planner/raw/` and `product/listing-workbook/raw/`, then
+   run the two listing builders; (c) paste the listing docs into Etsy,
+   running the tags through Marketplace Insights first; (d) after the
+   planner is live, set `BUNDLE_URL` in `build_calculator.py` to the listing
+   URL, rebuild, and the free calculator's buy slot flips on. A session can
+   do (d) and the bundle listings' docs the moment Chad reports the URLs.
 2. **Search Console re-exports, two missed.** The November 10 and December 10
    monthly re-exports never happened; the only export is October 10. Needs
    Chad (the property is his account). First comparisons when it happens:
@@ -1290,37 +1306,44 @@ against a written spec, and it landed the same day: `build_planner.py`,
 `planner_data.py` and `qa_planner.py`, one .xlsx of nine tabs, 49 systems, 100
 register rows and a 30 year forecast. All eleven QA cases pass against a real
 formula engine, plus a file-structure pass for the parts a formula engine
-cannot see, re-confirmed green on 2026-08-21. Nothing about it is on the site or on Etsy. What is left, in order:
+cannot see, re-confirmed green on 2026-08-21. Nothing about it is on the site
+or on Etsy, but as of 2026-12-24 (v1.46.0) the pipeline is done to the edge
+of what needs Chad:
 
-1. **Verify the numbers before listing, and treat this as the gate.** The
-   lifespans are sound: 19 of the 49 are locked to the kit's Watch List by a
-   build-time check, and the rest are consensus trade figures. **The costs and
-   the seven region factors are ours and are marked `estimate` or `consensus`
-   in column I, and none of them has been checked against a published source.**
-   The spec Chad wrote says it plainly: a buyer who finds a wildly wrong number
-   leaves a two-star review that kills the listing. Worth a pass against
-   Remodeling Magazine's Cost vs Value report and the InterNACHI life
-   expectancy chart, correcting `planner_data.py` and updating the source note
-   per row as it goes. Do not reproduce either source's table wholesale, cite
-   it per row.
-2. **Decide the price.** The old note here said $9.99. What got built is
-   considerably more than that sketch, and Chad's spec suggests $20 to $35
-   standalone and $40 to $50 bundled with the kit. The binding constraint is
-   still traffic rather than price, which argues for the top of the range
-   rather than the bottom: at these volumes the extra ten dollars is the whole
-   difference and there is nobody to lose.
-3. **Import it into Google Sheets once and run `qa_planner.py --checklist`.**
-   Five checks, and the fourth one, whether the chart survived, is the one that
-   matters, because the forecast chart with the reserve line dipping negative
-   is the listing screenshot.
-4. **Then the listing**, and a `build_planner_listing.py` alongside the other
-   three listing builders. There are no page renders to reuse here, so the
-   photos have to come from screenshots of the real workbook.
+1. **The cost gate is passed.** All 49 rows were checked on 2026-12-24
+   against published figures: HomeGuide's 2026 cost guides for every row,
+   Remodeling's Cost vs Value 2025 where it applies (the 2026 edition does
+   not exist yet, verified), and InterNACHI's life expectancy charts,
+   national and Florida, for the lifespans. Forty-two rows held as shipped.
+   Seven moved: gutters, exterior doors, chimney liner (stainless reline is
+   the standard job, so $4,000 fell to $2,500), electrical panel, interior
+   paint, the tankless range, and fiber cement's lifespan to 35. Every
+   consensus row's note now names its source, the Reference Data header
+   states the check, and the REGIONS factors stay `estimate` by rule. Both
+   QA suites re-ran green and the shipped .xlsx was rebuilt, which also
+   finally ships the 1.43.2 "on hand" Setup fix. The next re-check is worth
+   folding into the quarterly shelf pass, March 2027.
+2. **The price is decided: $34.99**, top of the spec's range, reasoning in
+   the listing doc's Price section, with the kit-plus-planner January bundle
+   at $44.99. Final call stays Chad's at publish.
+3. **The listing is written**: `product/etsy-listing-planner.md`, complete
+   to the binder listing's standard, with `build_planner_listing.py`
+   alongside the other listing builders. The photos have no page renders to
+   reuse, so the builder frames real screenshots dropped into
+   `product/listing-planner/raw/` (names tabled in the doc; `--wanted`
+   prints them with checkmarks).
+4. **What is left needs Chad**: the one-time Google Sheets import plus
+   `qa_planner.py --checklist` (five checks; number four, chart survival,
+   matters most, because the forecast chart dipping negative is the hero
+   screenshot), the ten raw captures, Marketplace Insights on the tags, and
+   Etsy itself. Then `BUNDLE_URL` in `build_calculator.py` flips the free
+   calculator's buy slot, which is a session task the moment the listing
+   URL exists.
 
-**One thing to weigh before any of that.** The shop's constraint is traffic,
-not products, and this is a fourth thing to sell to the same empty room. The
-free web calculator under next products is the item that changes that, and the
-planner's math is what it was waiting on.
+**One thing to weigh, still true after the pipeline.** The shop's constraint
+is traffic, not products, and this is a fourth thing to sell to the same
+empty room. The free web calculator exists for exactly that, and its
+`BUNDLE_URL` flip is what connects the traffic machine to this product.
 
 **The storm season workbook is built and unlisted.** Chad asked for it on
 2026-08-16 against a written spec and it landed the same day: `build_workbook.py`,
@@ -1336,24 +1359,27 @@ shutdown sequence, coming home, the go bag, what to photograph or the calm-week
 list in it. Those are narrative and sequential, they are better on paper, and
 duplicating them makes the bundle look like one product sold twice.
 
-What is left, in order:
+As of 2026-12-24 (v1.46.0) its pipeline matches the planner's: done to the
+edge of what needs Chad.
 
-1. **Decide the price.** The spec says $18 to $28 alone and $35 to $45 bundled
-   with the binder. The same argument as the planner applies and points at the
-   top of the range: the binding constraint is traffic rather than price, so at
-   these volumes the extra ten dollars is the whole difference and there is
-   nobody to lose.
-2. **Import it into Google Sheets once and run `qa_workbook.py --checklist`.**
-   Six checks. The one that matters is number 3, that B19 to B24 on
-   `Coverage & Deductibles` are empty, yellow, and refuse a typed zero, because
-   the entire safety argument for the product rests on a blank limit never
-   reading as a limit you are inside of.
-3. **The money screenshot is `Coverage & Deductibles`** with a $400,000 dwelling
-   limit and a 2 percent wind deductible resolving to $8,000, with the gap in
-   red below it. That one image is the pitch, and QA case 2 asserts the number.
-4. **Then the listing**, and a `build_workbook_listing.py` alongside the other
-   listing builders. There are no page renders to reuse, so the photos have to
-   come from screenshots of the real workbook, the same problem the planner has.
+1. **The price is decided: $27.99**, top of the spec's range, deliberately
+   above the binder because an engine outranks pages, with the
+   binder-plus-workbook bundle at $39.99. Reasoning in the listing doc's
+   Price section; final call stays Chad's at publish.
+2. **The listing is written**: `product/etsy-listing-workbook.md`, carrying
+   the carry/calculate line in both directions, with
+   `build_workbook_listing.py` framing real screenshots from
+   `product/listing-workbook/raw/` (names tabled in the doc; `--wanted`
+   prints them with checkmarks).
+3. **What is left needs Chad**: the one-time Google Sheets import plus
+   `qa_workbook.py --checklist`. Six checks, and the one that matters is
+   number 3, that B19 to B24 on `Coverage & Deductibles` are empty, yellow,
+   and refuse a typed zero, because the entire safety argument rests on a
+   blank limit never reading as a limit you are inside of. Then the ten raw
+   captures. **The money screenshot is `Coverage & Deductibles`** with a
+   $400,000 dwelling limit and a 2 percent wind deductible resolving to
+   $8,000, the gap in red below it: that one image is the hero inset and
+   image 3, and QA case 2 asserts the number.
 
 **Two things in the spec were changed on purpose, and both were right.** Em
 dashes came out of the dropdown values, because those strings are also `SUMIF`
